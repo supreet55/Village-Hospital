@@ -1,0 +1,42 @@
+﻿[
+  {
+    "id": 1,
+    "patientName": "Rahul Sharma",
+    "amount": 5000,
+    "paymentMethod": "UPI",
+    "status": "Paid",
+    "date": "2026-05-20"
+  },
+  {
+    "id": 2,
+    "patientName": "Priya Reddy",
+    "amount": 2500,
+    "paymentMethod": "Cash",
+    "status": "Pending",
+    "date": "2026-05-21"
+  },
+  {
+    "id": 3,
+    "patientName": "Arjun Patel",
+    "amount": 12000,
+    "paymentMethod": "Card",
+    "status": "Paid",
+    "date": "2026-05-21"
+  },
+  {
+    "id": 4,
+    "patientName": "Sneha Joshi",
+    "amount": 4200,
+    "paymentMethod": "Insurance",
+    "status": "Pending",
+    "date": "2026-05-22"
+  },
+  {
+    "id": 5,
+    "patientName": "Meera Kapoor",
+    "amount": 7600,
+    "paymentMethod": "UPI",
+    "status": "Paid",
+    "date": "2026-05-22"
+  }
+]

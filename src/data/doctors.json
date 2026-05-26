@@ -1,0 +1,82 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Dr. Mehta",
+    "degree": "MBBS, MD - General Medicine",
+    "specialization": "Diabetologist",
+    "experience": "10 Years",
+    "availability": "Available"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Kumar",
+    "degree": "MBBS, MD - Pediatrics",
+    "specialization": "Child Specialist",
+    "experience": "8 Years",
+    "availability": "Available"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Shah",
+    "degree": "MBBS, DM - Cardiology",
+    "specialization": "Cardiologist",
+    "experience": "15 Years",
+    "availability": "Busy"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Verma",
+    "degree": "MBBS, MD - Pulmonology",
+    "specialization": "Lung Specialist",
+    "experience": "12 Years",
+    "availability": "Available"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Rao",
+    "degree": "MBBS, MD - Neurology",
+    "specialization": "Neurologist",
+    "experience": "11 Years",
+    "availability": "On Leave"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Iyer",
+    "degree": "MBBS, MD - Infectious Diseases",
+    "specialization": "Infection Specialist",
+    "experience": "9 Years",
+    "availability": "Available"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Menon",
+    "degree": "MBBS, MD - Internal Medicine",
+    "specialization": "Hypertension Specialist",
+    "experience": "14 Years",
+    "availability": "Busy"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Patil",
+    "degree": "MBBS, MD - General Medicine",
+    "specialization": "Typhoid Specialist",
+    "experience": "7 Years",
+    "availability": "Available"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Gupta",
+    "degree": "MBBS, MS - Urology",
+    "specialization": "Urologist",
+    "experience": "13 Years",
+    "availability": "Available"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Sharma",
+    "degree": "MBBS, MD - Pulmonology",
+    "specialization": "Chest Specialist",
+    "experience": "16 Years",
+    "availability": "Busy"
+  }
+]

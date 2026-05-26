@@ -1,0 +1,92 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "age": 32,
+    "gender": "Male",
+    "disease": "Diabetes",
+    "doctor": "Dr. Mehta",
+    "status": "Admitted"
+  },
+  {
+    "id": 2,
+    "name": "Priya Reddy",
+    "age": 27,
+    "gender": "Female",
+    "disease": "Fever",
+    "doctor": "Dr. Kumar",
+    "status": "Discharged"
+  },
+  {
+    "id": 3,
+    "name": "Arjun Patel",
+    "age": 45,
+    "gender": "Male",
+    "disease": "Heart Disease",
+    "doctor": "Dr. Shah",
+    "status": "Critical"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Joshi",
+    "age": 30,
+    "gender": "Female",
+    "disease": "Asthma",
+    "doctor": "Dr. Verma",
+    "status": "Admitted"
+  },
+  {
+    "id": 5,
+    "name": "Karan Singh",
+    "age": 38,
+    "gender": "Male",
+    "disease": "Migraine",
+    "doctor": "Dr. Rao",
+    "status": "Under Observation"
+  },
+  {
+    "id": 6,
+    "name": "Anjali Desai",
+    "age": 25,
+    "gender": "Female",
+    "disease": "COVID-19",
+    "doctor": "Dr. Iyer",
+    "status": "Recovered"
+  },
+  {
+    "id": 7,
+    "name": "Vikram Nair",
+    "age": 50,
+    "gender": "Male",
+    "disease": "Hypertension",
+    "doctor": "Dr. Menon",
+    "status": "Admitted"
+  },
+  {
+    "id": 8,
+    "name": "Pooja Kulkarni",
+    "age": 29,
+    "gender": "Female",
+    "disease": "Typhoid",
+    "doctor": "Dr. Patil",
+    "status": "Discharged"
+  },
+  {
+    "id": 9,
+    "name": "Rohit Yadav",
+    "age": 41,
+    "gender": "Male",
+    "disease": "Kidney Stone",
+    "doctor": "Dr. Gupta",
+    "status": "Surgery Scheduled"
+  },
+  {
+    "id": 10,
+    "name": "Meera Kapoor",
+    "age": 35,
+    "gender": "Female",
+    "disease": "Pneumonia",
+    "doctor": "Dr. Sharma",
+    "status": "Admitted"
+  }
+]

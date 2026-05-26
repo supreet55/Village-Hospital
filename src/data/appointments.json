@@ -1,0 +1,47 @@
+﻿[
+  {
+    "id": 1,
+    "patientName": "Rahul Sharma",
+    "doctorName": "Dr. Mehta",
+    "department": "General Medicine",
+    "date": "2026-05-24",
+    "time": "10:00 AM",
+    "status": "Confirmed"
+  },
+  {
+    "id": 2,
+    "patientName": "Priya Reddy",
+    "doctorName": "Dr. Kumar",
+    "department": "Pediatrics",
+    "date": "2026-05-24",
+    "time": "11:30 AM",
+    "status": "Pending"
+  },
+  {
+    "id": 3,
+    "patientName": "Arjun Patel",
+    "doctorName": "Dr. Shah",
+    "department": "Cardiology",
+    "date": "2026-05-25",
+    "time": "09:00 AM",
+    "status": "Confirmed"
+  },
+  {
+    "id": 4,
+    "patientName": "Sneha Joshi",
+    "doctorName": "Dr. Verma",
+    "department": "Pulmonology",
+    "date": "2026-05-25",
+    "time": "01:00 PM",
+    "status": "Completed"
+  },
+  {
+    "id": 5,
+    "patientName": "Karan Singh",
+    "doctorName": "Dr. Rao",
+    "department": "Neurology",
+    "date": "2026-05-26",
+    "time": "03:30 PM",
+    "status": "Cancelled"
+  }
+]
